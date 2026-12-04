@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "slug": "blog/how-to-complain-about-your-insurer",
+  "type": "post",
+  "title": "Complain About Your Insurer: UK Ombudsman & US Steps",
+  "description": "How to complain about your insurer: UK steps to the Financial Ombudsman Service (8 weeks, 6 months) and how US state insurance departments handle complaints.",
+  "eyebrow": "Claims · Complaints",
+  "h1": "How to complain about your insurer: UK ombudsman and US state steps",
+  "intro": "A declined claim, a long delay or a renewal that does not add up does not have to be the end of the story. In the UK, the Financial Ombudsman Service can step in once your insurer has had its chance; in the US, your state department of insurance investigates complaints. Here are the steps, the deadlines and what to have ready. This is general information, not legal advice.",
+  "cardText": "Declined claim or long delay? UK ombudsman steps, key deadlines and how US state insurance departments help.",
+  "keywords": [
+    "how to complain about insurance company",
+    "financial ombudsman insurance complaint",
+    "insurance complaint uk",
+    "insurance claim declined complaint",
+    "financial ombudsman 8 weeks",
+    "state department of insurance complaint",
+    "complain about home insurance",
+    "final response letter insurance",
+    "insurance company complaint letter",
+    "how to escalate an insurance complaint"
+  ],
+  "sections": [
+    {
+      "h2": "Step 1: complain to your insurer first (UK)",
+      "html": "<p>The Financial Ombudsman Service (FOS) says to start by contacting the business, telling it what went wrong and saying how you would like it put right. Keep records of calls, emails and other evidence. The insurer then investigates and sends a <strong>final response</strong> explaining the outcome and how to escalate if you are still unhappy.</p><p>Before you complain, check your policy wording and the reason given for the decision. Our guides on <a href=\"/blog/how-to-make-a-home-insurance-claim/\">making a home insurance claim</a> and the <a href=\"/claims/\">claims hub</a> explain common reasons for refusals, such as exclusions, <a href=\"/blog/non-disclosure-misrepresentation/\">non-disclosure</a> and under-insurance.</p>"
+    },
+    {
+      "h2": "Step 2: the Financial Ombudsman Service and its deadlines",
+      "html": "<p>You can bring the complaint to the FOS if you are unhappy with the final response, or if the business has not replied within the time limits. Key figures from the FOS website, as of December 2026:</p><ul><li><strong>8 weeks:</strong> for most complaints a business has up to eight weeks to consider it.</li><li><strong>6 months:</strong> you need to come to the FOS within six months from the date on the final response.</li><li><strong>Time to complain to the business:</strong> within 6 years of the problem happening, or within 3 years of when you became aware (or should reasonably have realised) you had cause to complain.</li><li><strong>Exceptions:</strong> the FOS can look at late complaints in exceptional circumstances, such as serious ill health or a bereavement, or if the business did not send a valid final response.</li></ul><p>The FOS service is free and easy to use, and you do not need a lawyer or claims management company, though you may have someone help you. It handles complaints about many types of insurance, including motor, home and buildings, travel and pet. If the business treated you unfairly, the FOS will tell it to put you back where you would have been, and it might also ask it to make an award for distress and inconvenience.</p>"
+    },
+    {
+      "h2": "What to include in your complaint",
+      "html": "<ul><li>Your policy number, the claim reference and the dates of key events</li><li>A short, factual timeline of what happened and who you spoke to</li><li>The policy wording you rely on, and the insurer's reason for its decision</li><li>Copies of invoices, photos, repair estimates and correspondence</li><li>The outcome you want, such as payment of the claim, a corrected renewal or an apology</li></ul><p>Keep the tone calm and stick to facts; it makes it easier for the person reading to see the issue. Use the insurer's formal complaints process rather than the claims team if possible, so the 8-week clock is clearly running.</p>"
+    },
+    {
+      "h2": "US: file with your state department of insurance",
+      "html": "<p>In the US the National Association of Insurance Commissioners (NAIC) says to try to resolve the problem with your insurer first. If you are still unhappy, contact your <strong>state department of insurance</strong>. The process varies by state, but most accept complaints online, by mail or by phone. The department investigates eligible complaints at no cost, including unfair claim delays or denials, failure to honour your policy and unjustified cancellation or non-renewal. It forwards your complaint to the insurer, which must respond, and then decides whether the insurer acted fairly under your policy. The NAIC says insurers may not retaliate against you for filing.</p><p>Have your policy number and documents ready, a dated log of all communications, the relevant policy language, a factual chronological account and the outcome you want. Our guide to <a href=\"/usa/\">insurance in the USA</a> covers the basics of US cover.</p>"
+    },
+    {
+      "h2": "Elsewhere in Europe",
+      "html": "<p>Each EU country has its own complaints system and often an insurance ombudsman, so check the regulator or ombudsman for the country where the policy was sold. Our <a href=\"/europe/\">Europe insurance guide</a> lists examples. If the dispute involves a business policy, such as <a href=\"/public-liability-insurance/\">public liability</a>, the same first step applies: use the insurer's complaints process and keep written records.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does an insurer have to respond to a complaint in the UK?",
+      "a": "For most complaints the Financial Ombudsman Service says a business has up to 8 weeks to consider it. After that, or once you receive its final response, you can go to the ombudsman."
+    },
+    {
+      "q": "How long do I have to go to the Financial Ombudsman?",
+      "a": "You have 6 months from the date on the insurer's final response, with exceptions for exceptional circumstances or if the business did not send a valid final response."
+    },
+    {
+      "q": "Does it cost anything to complain to the ombudsman?",
+      "a": "No. The FOS says its service is free, and you do not need a lawyer or claims management company."
+    },
+    {
+      "q": "Who do I complain to about an insurer in the US?",
+      "a": "Try your insurer first, then contact your state department of insurance, which investigates eligible complaints at no cost, according to the NAIC."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Financial Ombudsman Service: How to complain",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain"
+    },
+    {
+      "title": "Financial Ombudsman Service: Time limits",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain/time-limits"
+    },
+    {
+      "title": "Financial Ombudsman Service: Insurance complaints",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/insurance"
+    },
+    {
+      "title": "NAIC: How to file a complaint",
+      "url": "https://content.naic.org/consumer/how-to-file-complaint"
+    }
+  ],
+  "related": [
+    "claims",
+    "blog/how-to-make-a-home-insurance-claim"
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Terraced_houses%2C_Fore_Street%2C_Bugle%2C_Cornwall_-_June_2024.jpg/1920px-Terraced_houses%2C_Fore_Street%2C_Bugle%2C_Cornwall_-_June_2024.jpg",
+    "alt": "A row of terraced houses on a street in Cornwall",
+    "credit": "Mutney / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Terraced_houses,_Fore_Street,_Bugle,_Cornwall_-_June_2024.jpg"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-07",
+  "updated": "2026-12-04",
   "type": "post",
   "slug": "blog/hurricane-deductibles-explained",
   "date": "2026-10-07",
@@ -30,6 +30,10 @@
     {
       "h2": "Flood is separate",
       "html": "<p>Storm surge and rising water are flood, which standard homeowners policies exclude. You need NFIP or private flood cover. See <a href=\"/flood-insurance/\">flood insurance</a> and the <a href=\"/blog/nfip-reauthorization-2026/\">NFIP deadline</a>.</p>"
+    },
+    {
+      "h2": "Where to find yours and what to ask your insurer",
+      "html": "<p>The Insurance Information Institute says to check your policy's <strong>Declarations page</strong> for the hurricane deductible. It is typically a percentage of your home's insured value rather than a fixed dollar amount, commonly 1% to 5%, and in some high-risk coastal areas insurers may require more than 5%. For example, on a home insured for $200,000, a 2% hurricane deductible means you pay the first $4,000 of covered hurricane damage yourself.</p><ul><li>What <strong>triggers</strong> the hurricane deductible: a hurricane watch or warning, or a storm upgraded to hurricane status by the National Weather Service? Triggers vary by state and insurer.</li><li>Whether a broader <strong>named storm</strong> deductible applies, which can also cover tropical storms.</li><li>Whether the deductible can apply more than once in a season. The III notes this depends on your state, so check your state's rules.</li><li>Whether you will have the cash to cover it, since a percentage deductible on a larger insured value can be several thousand dollars.</li></ul>"
     }
   ],
   "faqs": [
@@ -40,6 +44,10 @@
     {
       "q": "Does a tropical storm trigger the hurricane deductible?",
       "a": "It depends on the trigger definition in your policy and state rules."
+    },
+    {
+      "q": "Where do I find my hurricane deductible?",
+      "a": "On your policy's Declarations page, according to the Insurance Information Institute. If it is unclear, ask your insurer or agent to explain the trigger and the dollar amount in writing."
     }
   ],
   "sources": [
