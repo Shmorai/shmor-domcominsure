@@ -1,0 +1,84 @@
+{
+  "title": "Single Item Limit: Are Your Valuables Fully Covered?",
+  "description": "Contents insurance single item limit explained: what it is, how listing jewellery, watches and gadgets works, and how to avoid a claim shortfall.",
+  "eyebrow": "Contents insurance · Valuables",
+  "h1": "Single item limit on contents insurance: are your valuables really covered?",
+  "intro": "Most UK contents policies cap what they pay for any one item, however much your engagement ring or watch is worth. If you have never checked that number, a claim could leave you thousands short. Here is what the single item limit is, how to list valuables properly and what to ask before you renew. This is general information, not personal advice.",
+  "cardText": "Contents policies cap what they pay for one item. Check your limit and list valuables above it.",
+  "keywords": [
+    "single item limit",
+    "single item limit contents insurance",
+    "single article limit",
+    "contents insurance valuables",
+    "how to insure jewellery at home",
+    "specified items home insurance",
+    "high value items home insurance",
+    "list valuables on home insurance",
+    "contents insurance jewellery limit"
+  ],
+  "sections": [
+    {
+      "h2": "What is a single item limit?",
+      "html": "<p>A single item limit (also called a single article limit) is the most your contents insurer will pay for any one item, even if your total contents cover is much higher. The Association of British Insurers (ABI) says contents policies usually include a limit of this kind, with £1,500 given as an example, and MoneyHelper says many policies have one, often around £1,500. Your own figure may be higher or lower, so look at the policy schedule or summary of cover rather than assuming.</p><p>Many policies also set a separate cap on your valuables in total, and some treat a pair or set (earrings, a watch collection) as one item. Both limits sit alongside your overall <a href=\"/contents-insurance/\">contents sum insured</a>.</p>"
+    },
+    {
+      "h2": "Why it can catch people out",
+      "html": "<p>Say a policy has a £2,000 single item limit and a £5,000 ring is stolen. Unless the ring was listed, the most the insurer needs to pay is £2,000, which leaves a £3,000 gap. The limit applies to what you can claim for the item, not to the whole claim. Everyday things can also exceed it: a high-end laptop, a camera kit, a bicycle, a musical instrument or an expensive watch.</p><p>The Financial Ombudsman Service has looked at disputes where a default limit was not made clear to the customer, which is why checking the limit in your documents before you need it matters. Our guide to <a href=\"/blog/underinsurance-average-clause/\">underinsurance and the average clause</a> covers a related way a claim can be reduced.</p>"
+    },
+    {
+      "h2": "How to list or specify valuable items",
+      "html": "<p>MoneyHelper explains that if you want full cover for something worth more than the limit, such as jewellery, you would usually list the item on your policy. In practice that means:</p><ul><li><strong>Make a list</strong> of anything worth more than your single item limit, with the value of each.</li><li><strong>Tell your insurer or broker</strong> and ask for each item to be named (\"specified\") on the schedule, then check the schedule shows it.</li><li><strong>Keep proof</strong>: receipts, valuations, photos and serial numbers. Insurers may ask for evidence of value at claim time.</li><li><strong>Ask about conditions</strong>, such as security requirements for higher-value items or whether cover applies away from home.</li></ul><p>Listing items usually raises the premium, so weigh the extra cost against the risk of an uncovered loss. Valuables that are worth a lot in total may suit a specialist high-value policy, which is a question for a broker.</p>"
+    },
+    {
+      "h2": "Cover away from the home",
+      "html": "<p>Standard contents cover often applies mainly at your address. Some policies add \"personal possessions\" or \"away from home\" cover, usually with its own lower limits, for items you carry such as a phone, watch or jewellery. If you wear your valuables out, check whether they are covered outside the home and under what conditions. Travel is separate: see our <a href=\"/travel-insurance/\">travel insurance guide</a> for baggage and valuables limits there.</p>"
+    },
+    {
+      "h2": "A quick checklist before you renew",
+      "html": "<ul><li>Find the single item limit and the total valuables limit in your policy schedule.</li><li>Add up what your expensive items are worth today, not what you paid.</li><li>List anything over the limit, or ask about a specialist policy.</li><li>Check the sum insured still covers replacing everything, using our <a href=\"/how-to-compare-insurance/\">comparison guide</a> to line up like with like.</li><li>Update the list after birthdays, weddings or big purchases.</li></ul><p>If you ever need to claim, our <a href=\"/claims/\">claims guide</a> explains the steps.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a typical single item limit on contents insurance?",
+      "a": "It varies by insurer and policy. The ABI and MoneyHelper both mention figures around £1,500 as an example, but yours could be higher or lower, so check your policy schedule."
+    },
+    {
+      "q": "Do I need to list every valuable item?",
+      "a": "Usually only items worth more than your single item limit, or items you want named on the policy for certainty. Ask your insurer how it treats pairs, sets and items below the limit."
+    },
+    {
+      "q": "Is the single item limit the same as the total valuables limit?",
+      "a": "No. The single item limit caps one item. Many policies also cap all valuables together, so check both figures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ABI: Contents insurance",
+      "url": "https://www.abi.org.uk/policy-and-guidance/general-insurance/personal-insurance/home-insurance/contents-insurance"
+    },
+    {
+      "title": "MoneyHelper: What is contents insurance?",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/what-is-contents-insurance"
+    },
+    {
+      "title": "Financial Ombudsman Service: decision DRN-4782356 (limit not made clear)",
+      "url": "https://www.financial-ombudsman.org.uk/decision/DRN-4782356.pdf"
+    }
+  ],
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "slug": "blog/contents-insurance-single-item-limit-valuables",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+    "alt": "Bright living room with a sofa, cushions and a large window",
+    "credit": "Minh Pham",
+    "creditUrl": "https://unsplash.com/@minhphamdesign"
+  },
+  "related": [
+    "contents-insurance",
+    "home-insurance",
+    "blog/what-home-insurance-doesnt-cover"
+  ]
+}
