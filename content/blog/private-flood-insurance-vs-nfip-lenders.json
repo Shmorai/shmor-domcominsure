@@ -1,0 +1,84 @@
+{
+  "title": "Private Flood Insurance vs NFIP: Lender Rules",
+  "description": "Private flood insurance vs NFIP: what US lenders must accept, how the 30-day wait works and why a federal lapse doesn't touch private policies.",
+  "eyebrow": "Flood insurance · US",
+  "h1": "Private flood insurance vs NFIP: what your mortgage lender will accept",
+  "intro": "If your US home sits in a high-risk flood zone and has a federally backed mortgage, flood cover is a condition of the loan. Many owners assume that means a federal NFIP policy, but lenders can also take private flood insurance. Here is how the two compare, what the rules say lenders must accept, and why the NFIP's repeated short-term extensions make the difference matter. This is general information, not personal advice.",
+  "cardText": "Lenders can accept private flood policies as well as NFIP ones. Here is how the rules work.",
+  "keywords": [
+    "private flood insurance vs nfip",
+    "private flood insurance",
+    "does my lender accept private flood insurance",
+    "nfip vs private flood insurance",
+    "flood insurance mortgage requirement",
+    "flood insurance 30 day waiting period",
+    "what happens if nfip lapses",
+    "private flood insurance definition lender",
+    "flood insurance high risk zone"
+  ],
+  "sections": [
+    {
+      "h2": "Who has to buy flood insurance?",
+      "html": "<p>FEMA says homes and businesses in high-risk flood areas with mortgages from government-backed lenders are required to have flood insurance. Standard home policies do not cover flood damage, so this is a separate policy. Our <a href=\"/flood-insurance/\">flood insurance guide</a> explains what is and isn't covered and how the NFIP works.</p><p>The requirement comes from the lender's side of the loan, so it is the lender, not you, that decides whether a given policy is good enough. That is why it pays to ask before you buy.</p>"
+    },
+    {
+      "h2": "What lenders must accept: the \"private flood insurance\" definition",
+      "html": "<p>The FDIC's compliance manual for the Flood Disaster Protection Act sets out the rule. A regulated lender must accept a private flood policy that meets the regulatory definition of \"private flood insurance\". In summary, the policy has to be:</p><ul><li>issued by a licensed or approved insurer;</li><li>at least as broad as the standard NFIP policy (the SFIP); and</li><li>backed by 45 days' written notice to you and your lender (or servicer) before cancellation or non-renewal.</li></ul><p>A lender may treat a policy as meeting the definition without further review if the policy or an endorsement states: \"This policy meets the definition of private flood insurance.\" If you are shopping around, ask whether that wording appears.</p>"
+    },
+    {
+      "h2": "When a lender may accept a policy that falls short",
+      "html": "<p>Lenders also have discretion. The same FDIC guidance says a lender <em>may</em> accept a private policy that does not meet the definition if it gives the required coverage amount, comes from a licensed or approved insurer, names both borrower and lender as loss payees, and the lender documents in writing that it protects the loan. The lender can weigh things such as deductibles, cancellation notice, loss limits and the insurer's solvency.</p><p>\"May\" means no guarantee. Get the lender's answer in writing before you cancel or swap a policy.</p>"
+    },
+    {
+      "h2": "NFIP vs private: how they differ",
+      "html": "<p>The NFIP is a federal programme with one set of national rules. FEMA says most NFIP policies have a typical 30-day waiting period before cover starts, with exceptions such as a policy required by a lender or tied to a flood-map change. Private insurers set their own prices, limits, deductibles and waiting periods, and some define cover differently or exclude certain damage, so compare the wording line by line, not just the price. Our <a href=\"/how-to-compare-insurance/\">guide to comparing insurance</a> shows how to do that, and the <a href=\"/blog/excess-and-deductibles-explained/\">deductibles explainer</a> covers how those work.</p><p>Private policies may be available in some states and not others, and may offer higher limits than the NFIP in places. Availability depends on your property and location, so ask an agent or broker.</p>"
+    },
+    {
+      "h2": "Why the NFIP deadline matters, and what it doesn't change",
+      "html": "<p>Congress has renewed the NFIP in short-term steps. The Congressional Research Service counts 36 short-term extensions since the last long-term authorization ended in 2017. During a lapse, the NFIP cannot issue new policies or renew existing ones, and FEMA's borrowing power drops sharply, according to trade reporting on the most recent deadline of 11 December 2026 (as of 11 December 2026; check congress.gov and FEMA for the latest). Private flood insurance is not tied to that deadline.</p><p>Our post on <a href=\"/blog/nfip-reauthorization-2026/\">NFIP reauthorization</a> covers the background. Whichever policy you choose, remember the waiting period: buy well before storm season, not when forecasts turn bad.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does my mortgage lender have to accept private flood insurance?",
+      "a": "A regulated lender must accept a private policy that meets the regulatory definition of private flood insurance. It may also accept one that doesn't, at its discretion. Ask your lender in writing."
+    },
+    {
+      "q": "Is there a waiting period for flood insurance?",
+      "a": "FEMA says NFIP policies typically have a 30-day waiting period, with exceptions such as lender-required policies or map changes. Private insurers set their own waiting periods, so check the policy."
+    },
+    {
+      "q": "Is private flood insurance affected if the NFIP lapses?",
+      "a": "No. Private policies are issued by private insurers and are not tied to NFIP authorization, though availability and terms depend on the insurer and your property."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDIC Compliance Manual: Flood Disaster Protection Act (private flood insurance)",
+      "url": "https://www.fdic.gov/consumer-compliance-examination-manual/v-6-flood-disaster-protection-act"
+    },
+    {
+      "title": "FEMA: Flood insurance",
+      "url": "https://www.fema.gov/flood-insurance"
+    },
+    {
+      "title": "Congressional Research Service: What happens if the NFIP lapses? (IN10835)",
+      "url": "https://crsreports.congress.gov/product/pdf/IN/IN10835"
+    }
+  ],
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "slug": "blog/private-flood-insurance-vs-nfip-lenders",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1547683905-f686c993aae5",
+    "alt": "Cars partly submerged in a flooded river next to a stone bridge",
+    "credit": "Chris Gallagher",
+    "creditUrl": "https://unsplash.com/@chriswebdog"
+  },
+  "related": [
+    "flood-insurance",
+    "usa",
+    "blog/nfip-reauthorization-2026"
+  ]
+}
